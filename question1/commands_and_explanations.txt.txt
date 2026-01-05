@@ -1,0 +1,49 @@
+# Question 1: Environment Verification
+
+# 1. User Identity Verification
+whoami
+# Explanation: Shows I'm root user (admin) in this online Linux environment.
+
+id
+# Explanation: Shows user ID 0 (root) and group ID 0 (root group).
+
+# 2. Workspace Validation
+pwd
+# Explanation: Shows I'm in /root directory (root's home folder).
+
+ls -la
+# Explanation: Lists files in /root including .cache, .mozilla, bench.py, etc.
+
+# 3. Environment Confirmation File
+echo "linux user environment verified" > user_info.txt
+# Explanation: Creates verification file (note lowercase 'linux' as typed).
+
+# 4. File Integrity Check
+wc -c user_info.txt
+# Explanation: File has 32 characters (counts lowercase 'linux').
+
+# 5. Learning the Tools
+mkdir --help | head -10
+# Explanation: Shows BusyBox mkdir help. -p option creates parent directories.
+
+# 6. Home Directory Inspection
+ls ~ | sort
+# Explanation: Lists home directory contents sorted alphabetically.
+
+# 7. Log Investigation
+echo "admin login successful" > log.txt
+echo "user login failed" >> log.txt
+grep "admin" log.txt
+# Explanation: Found "admin login successful" in log.txt.
+
+# 8. System Information Check
+uname -r
+# Explanation: Shows kernel version 4.12.0-rc6-g48ec1f0-dirty.
+
+# 9. Network Connectivity Test
+ping -c 2 127.0.0.1
+# Explanation: Ping successful to localhost (127.0.0.1), 0% packet loss.
+
+# 10. System Health Awareness
+uptime
+# Explanation: Shows system up for 7 minutes, load averages all 0.00 (idle system).

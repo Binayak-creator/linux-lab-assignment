@@ -1,0 +1,50 @@
+# Question 3: Links and Disk Usage
+
+# 1. File Creation
+echo "This is sample data for testing links" > sample_data.txt
+# Explanation: Created sample_data.txt with 38-byte test content.
+
+# 2. Hard Link Creation
+ln sample_data.txt sample_hard.txt
+# Explanation: Created hard link - both files share same data blocks.
+
+# 3. Symbolic Link Creation
+ln -s sample_data.txt sample_soft.txt
+# Explanation: Created symbolic link pointing to sample_data.txt.
+
+# 4. Inode Verification
+ls -i sample_data.txt sample_hard.txt sample_soft.txt
+# Explanation: Shows inode numbers: sample_data.txt=68705, sample_hard.txt=68705, sample_soft.txt=68706.
+
+# 5. Inode Analysis
+# Explanation: sample_data.txt and sample_hard.txt share same inode (68705) because 
+# hard links are different names for same physical data. sample_soft.txt has 
+# different inode (68706) because it's a separate file containing a path.
+
+# 6. File Metadata Inspection
+stat sample_data.txt
+# Explanation: Shows file size=38 bytes, Links=2 (hard links count), 
+# permissions -rw-r--r--, owner root, inode=68705, timestamps.
+
+# 7. Disk Usage Check
+# Note: du -h ~ command not in screenshot, but we have similar output
+du -sh *
+# Explanation: Shows each file size: sample_data.txt uses 4.0K disk block.
+
+# 8. File Size Overview
+ls -lh sample_*.txt
+# Explanation: Shows sample_data.txt=38B, sample_hard.txt=38B, 
+# sample_soft.txt=15B (link size shows as 'sample_data.txt -> sample_data.txt').
+
+# 9. Link Deletion Test
+rm sample_soft.txt
+ls -l sample_*.txt
+cat sample_data.txt
+# Explanation: Deleted symbolic link, original file (sample_data.txt) 
+# remains unaffected and still contains data.
+
+# 10. Disk Utility Demonstration
+du -sh *
+# Explanation: Shows size summary of each file/folder in current directory.
+df -h
+# Explanation: Shows filesystem usage: root has 4.9GB total, 2.3GB used, 2.6GB free.

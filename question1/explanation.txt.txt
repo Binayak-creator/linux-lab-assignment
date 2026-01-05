@@ -1,0 +1,5 @@
+QUESTION 1 EXPLANATION:
+I performed basic Linux environment verification using an online Linux terminal.
+I verified user identity (root), checked the workspace, created confirmation files,
+and tested system tools. The outputs show real system information including kernel
+version 4.12.0 and 7 minutes of uptime. All commands executed successfully.

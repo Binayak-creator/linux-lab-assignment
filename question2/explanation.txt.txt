@@ -1,0 +1,8 @@
+QUESTION 2 EXPLANATION:
+I successfully demonstrated Linux file and directory management skills by
+creating and organizing a project workspace. I created directories, files,
+added content, verified metadata, duplicated files, renamed directories,
+created an archival structure, organized files, and verified paths. All
+commands executed successfully showing practical file organization skills.
+Note: File ownership shows 'root' as this online Linux environment runs
+with administrative privileges for simplicity.

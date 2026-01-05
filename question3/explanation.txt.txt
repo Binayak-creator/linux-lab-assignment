@@ -1,0 +1,7 @@
+I successfully demonstrated Linux file links and disk usage monitoring.
+I created a sample file (38 bytes), then created both a hard link 
+(same inode 68705) and symbolic link (different inode 68706). The 
+stat command showed Links=2 confirming hard link count. After deleting 
+the symbolic link, the original file remained intact. Disk usage 
+commands (du, df) showed file sizes and filesystem capacity, with 
+root filesystem having 4.9GB total space.

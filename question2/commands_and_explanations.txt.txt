@@ -1,0 +1,45 @@
+# Question 2: File and Directory Management
+
+# 1. Project Workspace Setup
+mkdir documents
+# Explanation: Created documents directory in /root for project files.
+
+# 2. File Creation
+cd documents
+touch plan.txt
+# Explanation: Navigated to documents and created empty plan.txt file.
+
+# 3. Content Addition
+echo "Finish linux lab by tonight - important!" > plan.txt
+# Explanation: Added project reminder to the file (note lowercase 'linux').
+
+# 4. File Metadata Verification
+ls -l plan.txt
+# Explanation: Shows -rw-r--r-- permissions, owner root, size 41 bytes, timestamp 23:17.
+# Note: Online environment shows root as owner instead of personal username.
+
+# 5. File Duplication
+cp plan.txt plan_copy.txt
+# Explanation: Created duplicate file named plan_copy.txt with same content.
+
+# 6. Directory Renaming
+cd ~
+mv documents project_documents
+# Explanation: Renamed directory from 'documents' to 'project_documents'.
+
+# 7. Archival Structure
+mkdir project_documents/archive
+# Explanation: Created archive subdirectory for backup organization.
+
+# 8. File Organization
+mv project_documents/plan_copy.txt project_documents/archive/
+# Explanation: Moved backup file into archive folder for better organization.
+
+# 9. Recursive Listing
+ls -R project_documents
+# Explanation: Shows complete structure: project_documents/ contains archive/ and plan.txt,
+# and archive/ contains plan_copy.txt.
+
+# 10. Path Verification
+find /root/project_documents -name "plan_copy.txt" -type f
+# Explanation: Found absolute path: /root/project_documents/archive/plan_copy.txt
